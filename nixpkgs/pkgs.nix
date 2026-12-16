@@ -179,6 +179,7 @@ in
     bluez
     bluez-alsa
     bluez-tools
+    bmake
     bootspec
     btop
     btrfs-progs
@@ -201,6 +202,7 @@ in
     coreutils
     coreutils-full
     cryptsetup
+    cups
     curl
     curlFull
     curlMinimal
@@ -290,6 +292,7 @@ in
     libffi
     libidn2
     libmpc
+    libpng
     libressl
     librevenge
     libsecret
