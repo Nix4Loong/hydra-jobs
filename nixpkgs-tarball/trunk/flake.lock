@@ -2,11 +2,11 @@
   "nodes": {
     "nixpkgs": {
       "locked": {
-        "lastModified": 1797929937,
-        "narHash": "sha256-k8qtDZdIG3XwpXziCMwcFI35/b+Q6fOr6DbVfEUytHE=",
+        "lastModified": 1797977717,
+        "narHash": "sha256-3wDZsLhevT5MjFuH+N2moWlNcKy9tEHnZJuJ8HLvO4Y=",
         "owner": "loongson-community",
         "repo": "nixpkgs",
-        "rev": "e57b85db357674f8073626f3139507dc6299fbc3",
+        "rev": "55bb44abcf24b42b001499c5a26adaacd6981352",
         "type": "github"
       },
       "original": {
